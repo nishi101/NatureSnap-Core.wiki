@@ -39,7 +39,7 @@
     <td>/imageUploader.php</td>
     <td>filename, description</td>
     <td>POST</td>
-    <td></td>
+    <td>[error,success:id]</td>
   </tr>
     <tr class="done">
   	<td>Image Delete</td>
